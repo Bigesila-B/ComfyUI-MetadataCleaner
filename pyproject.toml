@@ -1,0 +1,18 @@
+[project]
+name = "comfyui-metadata-cleaner"
+description = "Strip metadata & workflow info from ComfyUI output images/videos (PNG/JPEG/MP4/WebM/GIF/WebP, lossless). 无损去除图片/视频中的提示词、工作流与EXIF信息。"
+version = "1.0.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.urls]
+Repository = "https://github.com/Bigesila-B/ComfyUI-MetadataCleaner"
+
+[tool.comfy]
+PublisherId = "bigesila"
+DisplayName = "ComfyUI Metadata Cleaner"
